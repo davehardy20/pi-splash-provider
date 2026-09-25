@@ -1,0 +1,55 @@
+{
+  "name": "@davehardy20/pi-splash-provider",
+  "version": "0.1.0",
+  "description": "Pi package registering a local Splash (incoai/splash) server as an OpenAI-compatible model provider.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "splash",
+    "local-llm"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davehardy20/pi-splash-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davehardy20/pi-splash-provider/issues"
+  },
+  "homepage": "https://github.com/davehardy20/pi-splash-provider#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.83.0",
+    "@types/node": "^24.7.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
