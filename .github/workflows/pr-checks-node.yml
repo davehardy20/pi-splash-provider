@@ -25,4 +25,5 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit
       - run: npm run typecheck
       - run: npm test
+      - run: npm run test:sdk-dependencies -- /usr/bin/openssl
       - run: npm run build
