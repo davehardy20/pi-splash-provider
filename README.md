@@ -54,3 +54,22 @@ npm install
 npm run typecheck
 npm test
 ```
+
+## Development baseline
+
+Use Node.js 22.19.0 or newer and `npm ci --ignore-scripts`. The retained
+SDK 0.83.0 development baseline uses scoped `cross-spawn@7.1.2`, `undici@8.12.4`
+and `typebox@1.3.27` overrides, qualified against the actual SDK loader and
+SDK-relative process, transport/TLS and schema APIs. These replace the SDK
+package's literal pins within the same public API majors. Remaining advisory
+paths belong to the separate SDK upgrade stage.
+
+Run the dependency API probes with the installed OpenSSL executable:
+
+```bash
+npm run test:sdk-dependencies -- /opt/homebrew/opt/openssl@3/bin/openssl
+```
+
+Linux CI uses `/usr/bin/openssl`. The probes use private loopback fixtures,
+ephemeral certificates and an in-memory model-discovery response; they do not
+contact a model server or create an agent session.
