@@ -27,3 +27,4 @@ jobs:
       - run: npm test
       - run: npm run test:sdk-dependencies -- /usr/bin/openssl
       - run: npm run build
+      - run: npm audit --audit-level=high

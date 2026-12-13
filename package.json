@@ -43,7 +43,7 @@
     }
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "0.83.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
     "@types/node": "^24.7.2",
     "typescript": "^5.9.3",
     "vitest": "4.1.12"
@@ -58,9 +58,7 @@
       "vite": "7.3.8"
     },
     "@earendil-works/pi-coding-agent": {
-      "cross-spawn": "7.1.2",
-      "undici": "8.12.4",
-      "typebox": "1.3.27"
+      "minimatch": "11.0.12"
     }
   },
   "engines": {
